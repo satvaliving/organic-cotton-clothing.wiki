@@ -6,7 +6,7 @@ Inorganic clothing comes in a cheaper range, whereas you will have to spend a li
 
 Given below are three factors that enforce you to pick organic apparels only:
 
-A single purchase of [organic cotton clothing](https://www.satvaliving.com) supports organically grown cotton. In traditionally grown cotton, it has been noticed that almost 25% of all pesticides or insecticides are used to grow conventional cotton.
+A single purchase of [**organic cotton clothing**](https://www.satvaliving.com) supports organically grown cotton. In traditionally grown cotton, it has been noticed that almost 25% of all pesticides or insecticides are used to grow conventional cotton.
 
 Organic clothes are never bleached out with chemicals, artificial color, or other bleaching agents. That is why, these clothing lines move with you, NOT against you.
 
