@@ -1,6 +1,6 @@
 It is simply not an easy affair to make choices that are actually eco-friendly, even though we all are aware of the hazards of a harmful lifestyle. However, you may come across many businesses that are trying to be eco-friendly in their own way. For example, there are businesses that are utilizing the natural resources of energy, including the sun, wind and more!
 
-Not to your surprise, simple things can make a big difference when it comes to living a healthy and eco-friendly life. [Organic Clothing](https://www.satvaliving.com) is one of those small things. As the name suggests, organic clothing belongs to the production system that promotes soil biological activity. In this production system, harmful farm inputs are reduced to the minimum level, while supporting bio-diversity.
+Not to your surprise, simple things can make a big difference when it comes to living a healthy and eco-friendly life. [**Organic Clothing**](https://www.satvaliving.com) is one of those small things. As the name suggests, organic clothing belongs to the production system that promotes soil biological activity. In this production system, harmful farm inputs are reduced to the minimum level, while supporting bio-diversity.
 
 Did you know that only cotton crops, grown through conventional methods, are treated with 25% of pesticides?
 
